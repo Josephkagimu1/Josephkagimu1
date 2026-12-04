@@ -54,8 +54,7 @@
 
 | Repository | Contribution | PR |
 |:-----------|:-------------|:--:|
-| **DIGI-UW** | Prevent default logo flash on login page
- | [#4505](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4505) |
+| **DIGI-UW** | Prevent default logo flash on login page| [#4505](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4505) |
 
 ### 🛠️ Tech Stack
 
