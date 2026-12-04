@@ -50,6 +50,13 @@
 
 ---
 
+### ✅ Some of Merged Contributions at OpenELIS
+
+| Repository | Contribution | PR |
+|:-----------|:-------------|:--:|
+| **DIGI-UW** | Prevent default logo flash on login page- #4505
+ | [#4505](https://github.com/DIGI-UW/OpenELIS-Global-2/pull/4505) |
+
 ### 🛠️ Tech Stack
 
 ```text
